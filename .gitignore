@@ -6,3 +6,5 @@ debug
 foo.*
 *.log
 data
+config.bat
+node_modules
